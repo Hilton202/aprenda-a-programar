@@ -1,0 +1,1 @@
+{"bin":"server.js","description":"Aprenda a Programar do Zero — app desktop para Windows","name":"aprenda-a-programar","pkg":{"assets":["app.html"],"outputPath":"dist","targets":["node22-win-x64"]},"version":"1.0.0"}
