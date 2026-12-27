@@ -2,7 +2,7 @@
 
 Plataforma de aprendizado de programação para quem **nunca teve contato com tecnologia** e quer trabalhar na área, focada no mercado brasileiro.
 
-**▶️ Demo no ar:** https://gilded-bienenstitch-dfb896.netlify.app
+**▶️ Demo no ar:** https://aprenda-a-programar-hilton.netlify.app
 (No iPhone: abra no Safari → Compartilhar → "Adicionar à Tela de Início" e vira app.)
 
 ## O que tem dentro
